@@ -7,5 +7,5 @@ export const TOTAL_MISSIONS = 13;
 
 // Para ativar envio e galeria, crie um projeto Supabase e preencha os dados abaixo.
 // A chave anon/publishable é pública; NUNCA coloque a service_role aqui.
-export const SUPABASE_URL = "";
-export const SUPABASE_ANON_KEY = "";
+export const SUPABASE_URL = "https://iyikgnczvnlxxshdfgpr.supabase.co";
+export const SUPABASE_ANON_KEY = "sb_publishable_2Xe_NSERMe5m4SXwC1fBaA_4yvubQjG";
