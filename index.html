@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Photo Challenge Carretta 2026">
+  <title>Photo Challenge | Carretta 2026</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">C</span><span>CARRETTA <small>PHOTO CHALLENGE 2026</small></span></a>
+    <a class="admin-link" href="#admin">Administração</a>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">FORMATURA CARRETTA • 10 DE DEZEMBRO DE 2026</p>
+      <h1>Uma noite.<br><em>13 desafios.</em><br>Memórias para sempre.</h1>
+      <p class="intro">No dia 10/12/2026, uma nova missão a cada 15 minutos. Registre o momento, envie sua foto e faça parte dessa lembrança coletiva.</p>
+      <div class="event-pill"><span class="live-dot"></span><span id="event-status">Preparando o desafio</span></div>
+    </section>
+
+    <section class="current panel">
+      <div class="section-head"><div><p class="eyebrow">MISSÃO ATUAL</p><h2 id="mission-title">Aguardando início</h2></div><div class="mission-number" id="mission-number">--<small>/ 13</small></div></div>
+      <p id="mission-description" class="mission-description">A primeira missão será liberada às 20h30.</p>
+      <div class="timer-row"><div><span class="timer-label" id="timer-label">PRÓXIMA MISSÃO EM</span><strong id="countdown">--:--</strong></div><span class="time-chip" id="mission-time">20h30</span></div>
+      <div class="progress"><span id="progress-bar"></span></div>
+      <p class="tiny" id="schedule-note">Missões a cada 15 minutos • Horário de Brasília</p>
+    </section>
+
+    <section class="upload panel">
+      <p class="eyebrow">PARTICIPE</p><h2>Envie sua foto</h2>
+      <p class="muted">Escolha uma foto da galeria do seu celular. Não é necessário criar conta nem informar seu nome.</p>
+      <form id="upload-form">
+        <label class="file-picker" for="photo-file"><span class="upload-icon">＋</span><span><b>Escolher foto</b><small id="file-name">JPG, PNG ou WEBP • até 10 MB</small></span></label>
+        <input id="photo-file" type="file" accept="image/jpeg,image/png,image/webp" required>
+        <label class="consent"><input type="checkbox" id="consent" required><span>Autorizo o envio desta foto para avaliação e, se aprovada, exibição na galeria do evento.</span></label>
+        <button class="button gold" type="submit" id="send-button">Enviar foto</button>
+        <p class="feedback" id="upload-feedback" role="status"></p>
+      </form>
+      <p class="tiny">As fotos passam por aprovação da organização antes de aparecerem na galeria.</p>
+    </section>
+
+    <section class="gallery-section">
+      <div class="section-head"><div><p class="eyebrow">MOMENTOS DA NOITE</p><h2>Galeria Carretta</h2></div><span class="count-chip" id="photo-count">0 fotos</span></div>
+      <div class="gallery" id="gallery"><div class="empty-state">As fotos aprovadas aparecerão aqui durante o evento. ✨</div></div>
+    </section>
+
+    <section class="schedule panel">
+      <p class="eyebrow">ROTEIRO DA NOITE</p><h2>As 13 missões</h2>
+      <div id="mission-list" class="mission-list"></div>
+    </section>
+
+    <section class="admin-section panel" id="admin">
+      <p class="eyebrow">ORGANIZAÇÃO</p><h2>Painel administrativo</h2>
+      <p class="muted">A área administrativa será ativada após conectar o projeto ao Supabase e cadastrar o usuário responsável.</p>
+      <p class="tiny">Não compartilhe credenciais administrativas. A chave pública do Supabase não substitui a senha de acesso.</p>
+    </section>
+  </main>
+  <footer>CARRETTA 2026 <span>•</span> FEITO PARA GUARDAR MEMÓRIAS</footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
